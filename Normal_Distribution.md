@@ -1,10 +1,14 @@
 ## Normal Distribution
+
 ### Concept
+
 The normal distribution is the most widely used continuous distribution. It is also frequently called the Gaussian distribution, after the well-known mathematician Karl Friedrich Gauss
+
 ### Properties
 - symmetry
 - Large dataset can be seen as Normal Distribution
-## Conversion from to standard Normal Distribution
+- Conversion from to standard Normal Distribution
+- Normal Approximation to the Binomial Distribution when npq ≥ 5.
 
 ANOVA
 
