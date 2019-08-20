@@ -1,11 +1,6 @@
-### Continuous Probability
+The normal distribution is the most widely used continuous distribution. It is also frequently called the Gaussian distribution, after the well-known mathematician Karl Friedrich Gauss
 
-
-#### Normal Distribution
-
-- Large dataset can be seen as 
-
-
+- Large dataset can be seen as Normal Distribution
 
 ANOVA
 
