@@ -1,3 +1,23 @@
+### Discrete Probability Distributions
+
+- A weighted average of the number of hypertensives brought under control, where the weights are the observed probabilities. The expected value, in comparison, can be written as a similar weighted average, where the weights are the theoretical probabilities:
+
+
+#### Binomial Distribution
+- In many instances we want to evaluate binomial probabilities for n > 20 and/or for values of p not given in Table 1 of the Appendix. For sufficiently large n, the normal distribution can be used to approximate the binomial distribution, and tables of the normal distribution can be used to evaluate binomial probabilities.
+
+- Expected value and variance of a binomial distribution are np and npq, respectively.
+
+
+#### Poisson Distribution
+
+- Rare event
+- [Proof](https://medium.com/@andrew.chamberlain/deriving-the-poisson-distribution-from-the-binomial-distribution-840cc1668239)
+- If number excess 100 and enevt rate less than 0.01，can approximate Binormial
+- For a binomial distribution there are a finite number of trials n, and the number of events can be no larger than n. For a Poisson distribution the number of trials is essentially infinite and the number of events (or number of deaths) can be indefinitely large, although the probability of k events becomes very small as k increases.
+- For a Poisson distribution with parameter μ, the mean and variance are both equal to μ.
+
+
 ## Normal Distribution
 
 ### Concept
