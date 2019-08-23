@@ -1,4 +1,4 @@
 Getting Started
-- [BIOSTATISTICS](https://github.com/yanyuchen1661/SAS/wiki/BIOSTATISTICS)
+- [Descriptive statistics](https://github.com/yanyuchen1661/SAS/wiki/Descriptive statistics)
 -
 - 
