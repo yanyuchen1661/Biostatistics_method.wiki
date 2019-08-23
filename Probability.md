@@ -1,6 +1,3 @@
-
-### Probability
-
 #### Conditional Probability
 - Relative Risk is probability of disease given exposure compared with disease given non-exposure
 
